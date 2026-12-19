@@ -1,0 +1,167 @@
+
+:root {
+  --orange: #f97316;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--white);
+  color: var(--orange);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 30px;
+  color: var(--orange);
+}
+
+.logo span,
+.hero-content h1 span {
+  color: var(--white);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--orange);
+  font-weight: bold;
+}
+
+button {
+  background: var(--orange);
+  color: var(--white);
+  border: 2px solid var(--orange);
+  padding: 13px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: var(--white);
+  color: var(--orange);
+}
+
+.hero {
+  min-height: 650px;
+  background: var(--orange);
+  color: var(--white);
+  padding: 75px 8%;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.tagline {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  margin: 22px 0;
+}
+
+.hero-description {
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.outline-btn {
+  background: var(--white);
+  color: var(--orange);
+}
+
+.hero-highlights {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.hero-highlights h3 {
+  font-size: 17px;
+}
+
+.hero-highlights p {
+  margin-top: 8px;
+}
+
+.enquiry-card {
+  background: var(--white);
+  color: var(--orange);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.enquiry-card h2 {
+  margin-bottom: 12px;
+}
+
+.enquiry-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.enquiry-card input,
+.enquiry-card select {
+  padding: 13px;
+  border: 1px solid var(--orange);
+  border-radius: 5px;
+  color: var(--orange);
+  background: var(--white);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-highlights {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

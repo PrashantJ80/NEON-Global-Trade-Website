@@ -1,0 +1,46 @@
+.services {
+    padding: 80px 8%;
+    background: var(--white);
+}
+
+
+.services-container h2 {
+  color: var(--text);
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+}
+
+.service-card{
+    padding:30px;
+    background: white;
+    border-radius: 12px;
+    border-top: 4px solid var(--orange);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px){
+    .services-grid {
+        grid-template-columns: 1fr;
+
+    }
+}

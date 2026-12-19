@@ -1,0 +1,38 @@
+.hero{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #9a3412,
+        #c2410c
+    );
+    color: white;
+    padding: 30px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content span{
+    color: #fed7aa;
+}
+
+.hero-btn{
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background: white;
+    color: var(--orange-dark);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
