@@ -14,7 +14,7 @@ import GlobalNetwork from "./components/GlobalNetwork";
 import WhyBusinesses from "./components/WhyBusinesses";
 import Trusted from "./components/Trusted";
 import Footer from "./components/Footer";
-import { Contact } from "lucide-react";
+import Contact from "./components/Contact";
 
 
 function App() {
