@@ -1,27 +1,35 @@
+import Header from "./components/Header";
+import Services from "./components/Services";
+import About from './components/About';
+import Products from "./components/Product";
+import Procurement from "./components/Procurement";
+import WhyChoose from "./components/whyChoose";
+import Documentation from "./components/Documentation";
+import Customs from "./components/Custom";
+import QualityAssurance from "./components/QualityAssurance";
+import Logistics from "./components/Logistics";
+import TradeProcess from "./components/TradeProcess";
+import Warehousing from "./components/Warehousing";
+import GlobalNetwork from "./components/GlobalNetwork";
+import WhyBusinesses from "./components/WhyBusinesses";
+import Trusted from "./components/Trusted";
+import Footer from "./components/footer";
+import { Contact } from "lucide-react";
+
 
 function App() {
   return (
     <>
       {/* Navbar */}
-      <header className="navbar">
-        <h2 className="logo">NEON<span>.</span></h2>
-
-        <nav>
-          <a href="#home">Home</a>
-          <a href="#about">About Us</a>
-          <a href="#products">Products</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <button className="quote-btn">Get a Quote</button>
-      </header>
+      <Header />
 
       {/* Hero Section */}
       <section className="hero" id="home">
 
         <div className="hero-content">
-          <p className="tagline">CONNECTING BUSINESSES WORLDWIDE</p>
+          <p className="tagline">
+            CONNECTING BUSINESSES WORLDWIDE
+          </p>
 
           <h1>
             Global Trade.
@@ -37,7 +45,9 @@ function App() {
 
           <div className="hero-buttons">
             <button>Explore Services</button>
-            <button className="outline-btn">Contact Us</button>
+            <button className="outline-btn">
+              Contact Us
+            </button>
           </div>
 
           <div className="hero-highlights">
@@ -64,21 +74,51 @@ function App() {
           <p>Tell us what your business needs.</p>
 
           <form>
-            <input type="text" placeholder="Your Name" />
-            <input type="email" placeholder="Email Address" />
+            <input
+              type="text"
+              placeholder="Your Name"
+              required
+            />
 
-            <select defaultValue="">
-              <option value="" disabled>Select Service</option>
+            <input
+              type="email"
+              placeholder="Email Address"
+              required
+            />
+
+            <select defaultValue="" required>
+              <option value="" disabled>
+                Select Service
+              </option>
               <option>Export</option>
               <option>Import</option>
               <option>Logistics</option>
             </select>
 
-            <button type="submit">Submit Enquiry</button>
+            <button type="submit">
+              Submit Enquiry
+            </button>
           </form>
         </div>
 
       </section>
+      
+      <About />
+      <Products/>
+      <Procurement/>
+      <WhyChoose />
+      <Documentation/>
+      <Customs/>
+      <QualityAssurance />
+      <Logistics />
+      <TradeProcess />
+      <Warehousing />
+      <GlobalNetwork />
+      <WhyBusinesses />
+      <Trusted />
+      <Contact />
+      <Services />
+      <Footer />
     </>
   );
 }

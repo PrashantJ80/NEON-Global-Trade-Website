@@ -1,0 +1,80 @@
+
+.trade-process {
+  padding: 80px 8%;
+  background: var(--white);
+}
+
+.trade-process h2 {
+  text-align: center;
+  font-size: 36px;
+  color: var(--text);
+  margin-bottom: 15px;
+}
+
+.trade-subtitle {
+  text-align: center;
+  color: #4b5563;
+  margin-bottom: 55px;
+}
+
+.trade-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px 30px;
+}
+
+.trade-step {
+  position: relative;
+  text-align: center;
+  padding: 25px;
+  background: var(--orange-light);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.trade-step:hover {
+  transform: translateY(-6px);
+}
+
+.trade-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange);
+  color: white;
+  border-radius: 50%;
+}
+
+.trade-number {
+  display: block;
+  color: var(--orange-dark);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.trade-step h3 {
+  color: var(--text);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.trade-step p {
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .trade-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .trade-timeline {
+    grid-template-columns: 1fr;
+  }
+}

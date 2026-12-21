@@ -1,5 +1,6 @@
 
 import './Services.css';
+import { Ship, Plane, Truck, Warehouse, FileCheck } from "lucide-react";
 
 
 function Services(){
@@ -7,23 +8,29 @@ function Services(){
     const services = [
         {
             title: "Sea Freight",
-            description: "Reliable international shipping through major sea routes."
+            description: "Reliable international shipping through major sea routes.",
+            icon: Ship
+            
         },
         {
             title: "Air Freight",
-            description: "Fast and secure air cargo transportation."
+            description: "Fast and secure air cargo transportation.",
+            icon: Plane
         },
         {
             title: "Land Transportation",
-            description: "Efficient road transportation for your goods."
+            description: "Efficient road transportation for your goods.",
+            icon: Truck
         },
         {
             title: "Warehouse & Distribution",
-            description: "Safe storage and efficient distribution."
+            description: "Safe storage and efficient distribution.",
+            icon: Warehouse
         },
         {
             title:"Customs Clearance",
-            description: "Smooth import and export customs coordination."
+            description: "Smooth import and export customs coordination.",
+            icon: FileCheck
         }
     ];
     return(
@@ -37,6 +44,7 @@ function Services(){
             <div className="service-card" key={service.title}>
               <h3>{service.title}</h3>
               <p>{service.description}</p>
+              <service.icon size={40} />
             </div>
           ))}
         </div>

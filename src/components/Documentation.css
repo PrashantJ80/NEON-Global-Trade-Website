@@ -1,0 +1,109 @@
+.documentation {
+    padding: clamp(56px, 8vw, 96px) 8%;
+    background: var(--white);
+}
+
+.documentation h2 {
+    text-align: center;
+    font-size: clamp(28px, 3.5vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+.documentation h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    margin: 16px auto 0;
+    background: var(--orange);
+}
+
+.documentation-subtitle {
+    max-width: 640px;
+    margin: 0 auto 48px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.documentation-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.document-card {
+    background: var(--white);
+    padding: 32px 28px;
+    border: 1px solid #e5e7eb;
+    border-left: 3px solid var(--orange);
+    border-radius: 6px;
+    text-align: left;
+    box-shadow: 0 1px 3px rgba(17, 24, 39, 0.06);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(17, 24, 39, 0.1);
+}
+
+.document-card svg {
+    box-sizing: border-box;
+    width: 52px;
+    height: 52px;
+    padding: 12px;
+    margin-bottom: 20px;
+    color: var(--orange);
+    background: var(--orange-light);
+    border-radius: 6px;
+}
+
+.document-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text);
+}
+
+.document-card p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+@media (max-width: 900px) {
+    .documentation-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .documentation {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .documentation-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .document-card {
+        transition: none;
+    }
+
+    .document-card:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,65 @@
+
+.why-businesses {
+  padding: 80px 8%;
+  background: var(--orange-light);
+}
+
+.why-businesses h2 {
+  text-align: center;
+  font-size: 36px;
+  color: var(--text);
+  margin-bottom: 15px;
+}
+
+.why-businesses-subtitle {
+  text-align: center;
+  color: #4b5563;
+  margin-bottom: 40px;
+}
+
+.why-businesses-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.why-businesses-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.why-businesses-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-businesses-card svg {
+  color: var(--orange);
+  margin-bottom: 15px;
+}
+
+.why-businesses-card h3 {
+  color: var(--orange-dark);
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.why-businesses-card p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .why-businesses-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .why-businesses-container {
+    grid-template-columns: 1fr;
+  }
+}
