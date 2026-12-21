@@ -3,7 +3,7 @@ import Services from "./components/Services";
 import About from './components/About';
 import Products from "./components/Product";
 import Procurement from "./components/Procurement";
-import WhyChoose from "./components/whyChoose";
+import WhyChoose from "./components/WhyChoose";
 import Documentation from "./components/Documentation";
 import Customs from "./components/Custom";
 import QualityAssurance from "./components/QualityAssurance";
