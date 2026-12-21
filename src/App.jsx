@@ -3,7 +3,7 @@ import Services from "./components/Services";
 import About from './components/About';
 import Products from "./components/Product";
 import Procurement from "./components/Procurement";
-import WhyChoose from "./components/WhyChoose.jsx";
+import WhyChoose from "./components/WhyChoose";
 import Documentation from "./components/Documentation";
 import Customs from "./components/Custom";
 import QualityAssurance from "./components/QualityAssurance";
@@ -13,7 +13,7 @@ import Warehousing from "./components/Warehousing";
 import GlobalNetwork from "./components/GlobalNetwork";
 import WhyBusinesses from "./components/WhyBusinesses";
 import Trusted from "./components/Trusted";
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
 import { Contact } from "lucide-react";
 
 
