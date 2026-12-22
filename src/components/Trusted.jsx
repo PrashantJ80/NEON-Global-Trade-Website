@@ -1,11 +1,5 @@
-
 import "./Trusted.css";
-import {
-  ShieldCheck,
-  Globe,
-  MessageCircle,
-  Handshake
-} from "lucide-react";
+import { ShieldCheck, Globe, MessageCircle, Handshake } from "lucide-react";
 
 function Trusted() {
   const values = [
@@ -13,26 +7,26 @@ function Trusted() {
       title: "Transparent Communication",
       description:
         "Clear communication throughout business enquiries and coordination.",
-      icon: MessageCircle
+      icon: MessageCircle,
     },
     {
       title: "Global Business Connections",
       description:
         "Supporting connections between international buyers and suppliers.",
-      icon: Globe
+      icon: Globe,
     },
     {
       title: "Professional Coordination",
       description:
         "Organized coordination across sourcing, documentation and logistics.",
-      icon: Handshake
+      icon: Handshake,
     },
     {
       title: "Quality-Focused Approach",
       description:
         "Attention to product specifications and quality requirements.",
-      icon: ShieldCheck
-    }
+      icon: ShieldCheck,
+    },
   ];
 
   return (
@@ -57,11 +51,19 @@ function Trusted() {
       <div className="trusted-bottom">
         <h3>Your Business Relationship Starts Here</h3>
         <p>
-          Have an import, export or partnership enquiry?
-          Connect with Neon to discuss your requirements.
+          Have an import, export or partnership enquiry? Connect with Neon to
+          discuss your requirements.
         </p>
         <a href="#contact" className="trusted-btn">
           Connect With Us
+        </a>
+      </div>
+
+      <div className="trusted-reviews">
+        <h3>Client Testimonials & Partner Feedback</h3>
+        <p>Verified reviews will be published here once available.</p>
+        <a href="#contact" className="trusted-btn">
+          Share Your Experience
         </a>
       </div>
     </section>
