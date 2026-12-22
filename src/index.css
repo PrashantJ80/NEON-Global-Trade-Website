@@ -1,7 +1,10 @@
-
 :root {
   --orange: #f97316;
   --white: #ffffff;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-dark: #c2410c;
+  --text: #1f2937;
 }
 
 * {
@@ -10,31 +13,23 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, sans-serif;
   background: var(--white);
   color: var(--orange);
 }
 
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 8%;
-  background: var(--white);
-  position: sticky;
-  top: 0;
-  z-index: 100;
+section {
+  scroll-margin-top: 80px;
 }
 
 .logo {
   font-size: 30px;
   color: var(--orange);
-}
-
-.logo span,
-.hero-content h1 span {
-  color: var(--white);
 }
 
 nav {
@@ -63,105 +58,15 @@ button:hover {
   color: var(--orange);
 }
 
-.hero {
-  min-height: 650px;
-  background: var(--orange);
-  color: var(--white);
-  padding: 75px 8%;
-  display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
-  align-items: center;
-  gap: 50px;
-}
-
-.tagline {
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.hero-content h1 {
-  font-size: 52px;
-  margin: 22px 0;
-}
-
-.hero-description {
-  line-height: 1.8;
-  max-width: 550px;
-}
-
-.hero-buttons {
-  display: flex;
-  gap: 15px;
-  margin-top: 25px;
-}
-
-.outline-btn {
-  background: var(--white);
-  color: var(--orange);
-}
-
-.hero-highlights {
-  display: flex;
-  gap: 40px;
-  margin-top: 50px;
-}
-
-.hero-highlights h3 {
-  font-size: 17px;
-}
-
-.hero-highlights p {
-  margin-top: 8px;
-}
-
-.enquiry-card {
-  background: var(--white);
-  color: var(--orange);
-  padding: 30px;
-  border-radius: 12px;
-}
-
-.enquiry-card h2 {
-  margin-bottom: 12px;
-}
-
-.enquiry-card form {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  margin-top: 25px;
-}
-
-.enquiry-card input,
-.enquiry-card select {
-  padding: 13px;
-  border: 1px solid var(--orange);
-  border-radius: 5px;
-  color: var(--orange);
-  background: var(--white);
-}
-
 @media (max-width: 768px) {
-  .navbar {
-    flex-direction: column;
-    gap: 20px;
-  }
-
   nav {
     flex-wrap: wrap;
     justify-content: center;
   }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-content h1 {
-    font-size: 38px;
-  }
-
-  .hero-highlights {
-    flex-wrap: wrap;
-    gap: 20px;
-  }
 }
+body { color: var(--text); line-height: 1.6; }
+section > h2, section > div > h2 { text-align: center; line-height: 1.25; margin-bottom: 12px; }
+section p { max-width: 65ch; }
+section h2 + p { margin: 0 auto 40px; text-align: center; }
+img { max-width: 100%; display: block; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--orange-700); outline-offset: 2px; }

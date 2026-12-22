@@ -46,3 +46,7 @@
         grid-template-columns: 1fr;
     }
 }   
+.product-card svg {
+  color: var(--orange);
+  margin-top: 15px;
+}

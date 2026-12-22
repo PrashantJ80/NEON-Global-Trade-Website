@@ -1,21 +1,10 @@
-
-
-
-
 import "./Footer.css";
-import {
-  Globe,
-  Mail,
-  Phone,
-  MapPin,
-  ArrowUp
-} from "lucide-react";
+import { Globe, MapPin, ArrowUp } from "lucide-react";
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-
         {/* Company Information */}
         <div className="footer-about">
           <h2 className="footer-logo">
@@ -27,9 +16,9 @@ function Footer() {
             procurement and logistics solutions.
           </p>
 
-  <div className="footer-socials">
-  <p>Global Trade | Business Connections</p>
-</div>
+          <div className="footer-socials">
+            <p>Global Trade | Business Connections</p>
+          </div>
         </div>
 
         {/* Quick Links */}
@@ -56,18 +45,13 @@ function Footer() {
         {/* Contact Information */}
         <div className="footer-contact">
           <h3>Contact Information</h3>
-
-          <p><Mail size={18} /> Business Email</p>
-          <p><Phone size={18} /> Contact Number</p>
           <p><MapPin size={18} /> Global Trade Operations</p>
+          <p><a href="#contact">Send an Enquiry</a></p>
         </div>
-
       </div>
 
       <div className="footer-bottom">
-        <p>
-          © {new Date().getFullYear()} NEON. All Rights Reserved.
-        </p>
+        <p>© {new Date().getFullYear()} NEON. All Rights Reserved.</p>
 
         <a href="#home" className="back-to-top">
           Back to Top <ArrowUp size={16} />

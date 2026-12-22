@@ -99,3 +99,20 @@
     grid-template-columns: 1fr;
   }
 }
+
+.trusted-reviews {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed var(--orange);
+  border-radius: 10px;
+}
+
+.trusted-reviews p {
+  margin: 10px auto 18px;
+}
+
+section p { max-width: 65ch; margin-inline: auto; }
+
+.hero-text, .about-text p { margin-inline: 0; }

@@ -10,7 +10,7 @@ function Header() {
     { name: "About Us", href: "#about" },
     { name: "Products", href: "#products" },
     { name: "Services", href: "#services" },
-    { name: "Global Network", href: "#global" },
+    { name: "Global Network", href: "#global-network" },
     { name: "Contact", href: "#contact" },
   ];
 

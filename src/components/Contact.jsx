@@ -1,9 +1,8 @@
 import { useState } from "react";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { MapPin, Send } from "lucide-react";
 import "./Contact.css";
 
-// Replace with the real business email before submitting
-const CONTACT_EMAIL = "your-email@example.com";
+const CONTACT_EMAIL = "your-email@example.com"; // put your own or a demo email
 
 const ENQUIRY_TYPES = [
   "Import Enquiry",
@@ -11,12 +10,6 @@ const ENQUIRY_TYPES = [
   "Request a Business Quote",
   "Business Partnership",
   "General Enquiry",
-];
-
-const CONTACT_DETAILS = [
-  { Icon: Mail, label: "Business Email" },
-  { Icon: Phone, label: "Contact Number" },
-  { Icon: MapPin, label: "Global Trade Operations" },
 ];
 
 const INITIAL_FORM = {
@@ -65,12 +58,10 @@ function Contact() {
             business enquiry.
           </p>
 
-          {CONTACT_DETAILS.map(({ Icon, label }) => (
-            <div className="contact-detail" key={label}>
-              <Icon size={22} aria-hidden="true" />
-              <span>{label}</span>
-            </div>
-          ))}
+          <div className="contact-detail">
+            <MapPin size={22} aria-hidden="true" />
+            <span>Global Trade Operations</span>
+          </div>
         </div>
 
         <form className="contact-form" onSubmit={handleSubmit}>

@@ -1,6 +1,11 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Ship, Plane, Truck } from "lucide-react";
 import "./Hero.css";
+
+const CONTACT_EMAIL = "your-email@example.com"; // put your real email
+const slides = ["/slide1.jpg", "/slide2.jpg", "/slide3.jpg"];
+const overlay =
+  "linear-gradient(135deg, rgba(194,65,12,0.92), rgba(234,88,12,0.7))";
 
 const modes = [
   { id: "sea", label: "Sea", icon: Ship },
@@ -13,14 +18,32 @@ const highlights = ["Export", "Import", "Logistics"];
 function Hero() {
   const [mode, setMode] = useState("sea");
   const [sent, setSent] = useState(false);
+  const [slide, setSlide] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(
+      () => setSlide((s) => (s + 1) % slides.length),
+      5000
+    );
+    return () => clearInterval(timer);
+  }, []);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setSent(true); // later: send data to your backend
+    const data = Object.fromEntries(new FormData(e.target));
+    const body = `Mode: ${mode}\nFrom: ${data.origin}\nTo: ${data.destination}\nCargo: ${data.cargo}\nEmail: ${data.email}`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+      "Shipment Enquiry"
+    )}&body=${encodeURIComponent(body)}`;
+    setSent(true);
   };
 
   return (
-    <section className="hero" id="home">
+    <section
+      className="hero"
+      id="home"
+      style={{ backgroundImage: `${overlay}, url(${slides[slide]})` }}
+    >
       <div className="hero-inner">
         <div className="hero-content">
           <p className="hero-eyebrow">NEON Global Trade</p>
@@ -42,7 +65,7 @@ function Hero() {
           </div>
         </div>
 
-        <form className="enquiry-card" onSubmit={handleSubmit}>
+        <form id="enquiry" className="enquiry-card" onSubmit={handleSubmit}>
           <h2>Shipment Enquiry</h2>
 
           <div className="mode-tabs">
@@ -58,10 +81,10 @@ function Hero() {
             ))}
           </div>
 
-          <input required placeholder="Origin country" />
-          <input required placeholder="Destination country" />
-          <input required placeholder="Cargo type" />
-          <input required type="email" placeholder="Business email" />
+          <input name="origin" required placeholder="Origin country" />
+          <input name="destination" required placeholder="Destination country" />
+          <input name="cargo" required placeholder="Cargo type" />
+          <input name="email" required type="email" placeholder="Business email" />
 
           <button className="btn btn-orange" type="submit">
             Get Quote
@@ -69,7 +92,7 @@ function Hero() {
 
           {sent && (
             <p className="form-success">
-              Thank you. Our team will contact you shortly.
+              Your email app should open. Press send to submit your enquiry.
             </p>
           )}
         </form>
