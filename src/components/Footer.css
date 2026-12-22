@@ -108,3 +108,31 @@
     text-align: center;
   }
 }
+
+.footer-links a {
+  width: fit-content;
+  background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+  padding-bottom: 3px;
+  transition: background-size 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  background-size: 100% 2px;
+  transform: translateX(4px);
+}
+
+.back-to-top {
+  transition: transform 0.3s ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-links a,
+  .back-to-top {
+    transition: none;
+  }
+}

@@ -70,3 +70,24 @@ section p { max-width: 65ch; }
 section h2 + p { margin: 0 auto 40px; text-align: center; }
 img { max-width: 100%; display: block; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--orange-700); outline-offset: 2px; }
+
+.service-card, .why-card, .document-card, .customs-card, .quality-card,
+.logistics-card, .trade-step, .warehousing-card, .global-card,
+.why-businesses-card, .trusted-card, .product-card {
+  transition: translate 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover, .why-card:hover, .document-card:hover, .customs-card:hover,
+.quality-card:hover, .logistics-card:hover, .trade-step:hover, .warehousing-card:hover,
+.global-card:hover, .why-businesses-card:hover, .trusted-card:hover, .product-card:hover {
+  translate: 0 -6px;
+  box-shadow: 0 12px 28px rgba(249, 115, 22, 0.18);
+}
+
+.product-card:hover {
+  transform: none; /* avoids lifting twice */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
