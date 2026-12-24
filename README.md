@@ -1,16 +1,115 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# NEON Global Trade Website
 
-Currently, two official plugins are available:
+A responsive corporate website designed for an international import and export business. The website presents company information, products, services, global trade networks, and contact details through a modern user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+[Visit Live Website](https://neon-one-gamma.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the Oxlint configuration
+- Modern and professional corporate design
+- Responsive layout for desktop, tablet, and mobile
+- Interactive navigation menu
+- Company overview and business information
+- Product and service sections
+- Global trade network section
+- Contact section
+- Reusable React components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- Bootstrap
+- CSS3
+- Lucide Icons
+- Vercel
+
+## 📂 Project Structure
+
+```text
+NEON-Global-Trade-Website/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/PrashantJ80/NEON-Global-Trade-Website.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd NEON-Global-Trade-Website
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## 🏗️ Production Build
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📌 Project Objective
+
+The objective of this project is to develop a professional digital presence for a global trading company while demonstrating responsive web design, component-based architecture, and modern frontend development practices.
+
+## 🔮 Future Enhancements
+
+- Backend integration using Node.js and Express.js
+- MongoDB database integration
+- Functional contact and inquiry forms
+- Admin dashboard
+- Product management system
+- Authentication and authorization
+
+## 🚀 Deployment
+
+The website is deployed on Vercel.
+
+[Live Website](https://neon-one-gamma.vercel.app/)
+
+## 👨‍💻 Developer
+
+**Prashant Jadhav**
+
+- GitHub: [PrashantJ80](https://github.com/PrashantJ80)
+
+## 📄 Project Type
+
+Corporate Website | Web Development | Internship Project
