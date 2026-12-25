@@ -1,115 +1,119 @@
+# NEON Global Trade 🌐
 
-# NEON Global Trade Website
+**A Modern Corporate Import & Export Website**
 
-A responsive corporate website designed for an international import and export business. The website presents company information, products, services, global trade networks, and contact details through a modern user interface.
+[![Live Website](https://img.shields.io/badge/Live-Website-success)](https://neon-one-gamma.vercel.app/)
+![React](https://img.shields.io/badge/React-Frontend-blue)
+![Vite](https://img.shields.io/badge/Vite-Build-purple)
+![Status](https://img.shields.io/badge/Project-Internship-orange)
 
-## 🌐 Live Demo
+## 🌍 Project Overview
 
-[Visit Live Website](https://neon-one-gamma.vercel.app/)
+NEON Global Trade is a responsive corporate website designed to represent an international import and export business.
 
-## 🚀 Features
+The platform provides a professional digital presence for showcasing business activities, products, services, and global trade capabilities. It focuses on clean UI, responsive layouts, and an accessible user experience.
 
-- Modern and professional corporate design
+## 🚀 Live Demo
+
+**Website:** https://neon-one-gamma.vercel.app/
+
+## ✨ Key Features
+
+- Professional corporate website design
 - Responsive layout for desktop, tablet, and mobile
-- Interactive navigation menu
-- Company overview and business information
-- Product and service sections
-- Global trade network section
-- Contact section
-- Reusable React components
+- Modern navigation and user interface
+- Company introduction and About Us section
+- Products and Services sections
+- Global Network section
+- Contact section with inquiry form
+- Interactive UI elements and icons
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
-- React.js
-- Vite
-- JavaScript
-- Bootstrap
-- CSS3
-- Lucide Icons
-- Vercel
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development and build tool |
+| JavaScript | Application logic |
+| Bootstrap | Responsive UI |
+| CSS3 | Styling and layouts |
+| Lucide React | Icons |
+| Node.js | Backend runtime |
+| Express.js | Backend API |
+| MongoDB Atlas | Database |
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 NEON-Global-Trade-Website/
+│
 ├── public/
+│
 ├── src/
 │   ├── components/
+│   ├── assets/
 │   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
+│   ├── main.jsx
+│   └── index.css
+│
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── vite.config.js
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+## ⚙️ Installation & Setup
 
-### 1. Clone the repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/PrashantJ80/NEON-Global-Trade-Website.git
 ```
 
-### 2. Navigate to the project directory
+**2. Navigate to the project directory**
 
 ```bash
 cd NEON-Global-Trade-Website
 ```
 
-### 3. Install dependencies
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+**4. Start the development server**
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in the terminal.
+**5. Open in browser**
 
-## 🏗️ Production Build
-
-```bash
-npm run build
+```text
+http://localhost:5173
 ```
 
-To preview the production build:
+## 🌐 Deployment
 
-```bash
-npm run preview
-```
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
 
-## 📌 Project Objective
+*Backend deployment and contact form submission should be verified before treating the integration as production-ready.*
 
-The objective of this project is to develop a professional digital presence for a global trading company while demonstrating responsive web design, component-based architecture, and modern frontend development practices.
+## 🎯 Project Objective
 
-## 🔮 Future Enhancements
-
-- Backend integration using Node.js and Express.js
-- MongoDB database integration
-- Functional contact and inquiry forms
-- Admin dashboard
-- Product management system
-- Authentication and authorization
-
-## 🚀 Deployment
-
-The website is deployed on Vercel.
-
-[Live Website](https://neon-one-gamma.vercel.app/)
+The objective of this project is to develop a professional business website that demonstrates frontend development skills, responsive web design, component-based architecture, and backend integration.
 
 ## 👨‍💻 Developer
 
 **Prashant Jadhav**
 
-- GitHub: [PrashantJ80](https://github.com/PrashantJ80)
+- GitHub: https://github.com/PrashantJ80
+- LinkedIn: [Add your LinkedIn profile URL]
 
-## 📄 Project Type
+## 📄 License
 
-Corporate Website | Web Development | Internship Project
+This project was developed as part of a Full-Stack Web Development Internship assignment.
