@@ -136,7 +136,6 @@ The objective of this project is to develop a professional business website that
 **Prashant Jadhav**
 
 - GitHub: https://github.com/PrashantJ80
-- LinkedIn: [Add your LinkedIn profile URL]
 
 ## 📄 License
 
