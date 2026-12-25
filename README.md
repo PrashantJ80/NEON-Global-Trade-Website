@@ -47,19 +47,43 @@ The platform provides a professional digital presence for showcasing business ac
 ```text
 NEON-Global-Trade-Website/
 │
-├── public/
+├── public/                  # Static images (slide1–3.jpg)
 │
-├── src/
-│   ├── components/
-│   ├── assets/
+├── server/                  # Express backend
+│   ├── models/
+│   │   └── Enquiry.js       # Enquiry data model
+│   ├── server.js            # Server entry point
+│   ├── package.json
+│   └── package-lock.json
+│
+├── src/                     # React frontend
+│   ├── components/          # Each component has a .jsx and .css file
+│   │   ├── Header
+│   │   ├── Hero
+│   │   ├── Trusted
+│   │   ├── About
+│   │   ├── Product
+│   │   ├── Services
+│   │   ├── Procurement
+│   │   ├── QualityAssurance
+│   │   ├── Warehousing
+│   │   ├── Logistics
+│   │   ├── Documentation
+│   │   ├── Custom
+│   │   ├── TradeProcess
+│   │   ├── GlobalNetwork
+│   │   ├── WhyChoose
+│   │   ├── WhyBusinesses
+│   │   ├── Contact
+│   │   └── Footer
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
 │
 ├── index.html
+├── vite.config.js
 ├── package.json
 ├── package-lock.json
-├── vite.config.js
 └── README.md
 ```
 
