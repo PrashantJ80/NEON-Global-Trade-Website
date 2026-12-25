@@ -1,8 +1,7 @@
+
 import { useState } from "react";
 import { MapPin, Send } from "lucide-react";
 import "./Contact.css";
-
-const CONTACT_EMAIL = "your-email@example.com"; // put your own or a demo email
 
 const ENQUIRY_TYPES = [
   "Import Enquiry",
@@ -19,31 +18,72 @@ const INITIAL_FORM = {
   message: "",
 };
 
+const API_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 function Contact() {
   const [formData, setFormData] = useState(INITIAL_FORM);
+  const [submitting, setSubmitting] = useState(false);
+  const [status, setStatus] = useState("");
+  const [success, setSuccess] = useState(false);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+
+    setFormData((prev) => ({
+      ...prev,
+      [name]: value,
+    }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const { name, email, enquiryType, message } = formData;
 
-    const subject = encodeURIComponent(`${enquiryType} - ${name.trim()}`);
-    const body = encodeURIComponent(
-      `Name: ${name.trim()}\nEmail: ${email}\nEnquiry: ${enquiryType}\nMessage: ${message.trim()}`
-    );
+    setSubmitting(true);
+    setStatus("");
+    setSuccess(false);
 
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    try {
+      const response = await fetch(`${API_URL}/api/enquiries`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || "Submission failed.");
+      }
+
+      setSuccess(true);
+      setStatus("Your enquiry has been submitted successfully!");
+      setFormData(INITIAL_FORM);
+    } catch (error) {
+      setSuccess(false);
+      setStatus(
+        error.message || "Unable to submit enquiry. Please try again."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
-    <section className="contact" id="contact" aria-labelledby="contact-title">
+    <section
+      className="contact"
+      id="contact"
+      aria-labelledby="contact-title"
+    >
       <div className="contact-heading">
         <span>LET'S CONNECT</span>
-        <h2 id="contact-title">Ready to Start Your Global Trade Journey?</h2>
+
+        <h2 id="contact-title">
+          Ready to Start Your Global Trade Journey?
+        </h2>
+
         <p>
           Contact Neon for business quotes, partnerships and import or export
           enquiries.
@@ -53,6 +93,7 @@ function Contact() {
       <div className="contact-container">
         <div className="contact-info">
           <h3>Let's Discuss Your Business</h3>
+
           <p>
             Share your requirements with us. Our team can coordinate your
             business enquiry.
@@ -76,6 +117,7 @@ function Contact() {
             value={formData.name}
             onChange={handleChange}
             pattern=".*\S.*"
+            maxLength={100}
             required
           />
 
@@ -87,6 +129,7 @@ function Contact() {
             placeholder="Your Email"
             value={formData.email}
             onChange={handleChange}
+            maxLength={254}
             required
           />
 
@@ -97,7 +140,9 @@ function Contact() {
             onChange={handleChange}
           >
             {ENQUIRY_TYPES.map((type) => (
-              <option key={type}>{type}</option>
+              <option key={type} value={type}>
+                {type}
+              </option>
             ))}
           </select>
 
@@ -106,13 +151,27 @@ function Contact() {
             aria-label="Your message"
             placeholder="Tell us about your requirements..."
             rows="5"
+            maxLength={5000}
             value={formData.message}
             onChange={handleChange}
             required
           />
 
-          <button type="submit">
-            Send Enquiry <Send size={17} aria-hidden="true" />
+          {status && (
+            <p
+              role="status"
+              aria-live="polite"
+              style={{
+                color: success ? "green" : "red",
+              }}
+            >
+              {status}
+            </p>
+          )}
+
+          <button type="submit" disabled={submitting}>
+            {submitting ? "Submitting..." : "Send Enquiry"}
+            <Send size={17} aria-hidden="true" />
           </button>
         </form>
       </div>
